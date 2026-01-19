@@ -7,6 +7,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:calc/screens/home.dart';
 
 import 'package:calc/main.dart';
 
@@ -29,7 +30,7 @@ class CalcApp extends StatelessWidget {
           ),
         ),
       ),
-      home: CalcHomePage(),
+      home: HomeScreen(),
     );
   }
 }
