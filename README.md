@@ -1,4 +1,4 @@
-# 🧮 Calc
+# 🧮 Calc 2.0(Coming soon)
 
 A **simple, sleek calculator app** built with **Flutter**, featuring a **modern dark UI**, **rounded gradient buttons**, and a **clean, intuitive user experience**.
 
